@@ -50,7 +50,7 @@ def test_blank_values_fall_back_to_defaults():
     assert config.log_file is None  # explicit empty LOG_FILE disables file logging
 
 
-@pytest.mark.parametrize("value", ["abc", "12.5", "7139916921x"])
+@pytest.mark.parametrize("value", ["abc", "12.5", "12345x"])
 def test_invalid_admin_user_id_raises(value):
     with pytest.raises(ConfigError, match="ADMIN_USER_ID"):
         Config.from_env({"ADMIN_USER_ID": value})
