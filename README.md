@@ -201,7 +201,7 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) for the full workflow (project la
 
 ## 👨‍💻 Developer
 
-**Abod Jamal** — Software Developer & Computer Science Graduate  
+**Abd Alrahman Shohada** — Software Developer & Computer Science Graduate  
 Passionate about building modern applications, clean architecture, automation, and smooth user experiences. Based in Gaza, Palestine.
 
 ### 🌐 Connect With Me
