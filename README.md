@@ -138,6 +138,17 @@ newsbot
 python -m newsbot
 ```
 
+### Run with Docker Compose
+
+Copy `.env.example` to `.env` and set your real `BOT_TOKEN` and `ADMIN_USER_ID` there. The Compose setup builds a minimal Python 3.12 image, runs the bot as an unprivileged user, and stores the SQLite database and log in a named volume:
+
+```bash
+docker compose up --build -d
+docker compose logs -f newsbot
+```
+
+The database remains in the `newsbot-data` volume when the container is replaced. Stop the service with `docker compose down`; keep the volume to preserve bot state. The `.dockerignore` excludes `.env` files and local database files from the build context.
+
 ---
 
 ## 🧪 Development & Testing

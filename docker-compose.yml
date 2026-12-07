@@ -1,0 +1,14 @@
+services:
+  newsbot:
+    build: .
+    env_file:
+      - .env
+    environment:
+      DB_PATH: /data/newsbot.db
+      LOG_FILE: /data/newsbot.log
+    restart: unless-stopped
+    volumes:
+      - newsbot-data:/data
+
+volumes:
+  newsbot-data:
